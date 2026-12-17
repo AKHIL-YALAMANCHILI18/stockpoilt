@@ -140,9 +140,12 @@ npm run test:integration
 
 ---
 
-## 8. Vercel Deployment
+## 8. GitHub & Vercel Deployment
 
-1. Push repository to GitHub/GitLab.
+- **GitHub Repository**: https://github.com/AKHIL-YALAMANCHILI18/stockpoilt
+- **Live Vercel URL**: https://stockpilot-five-beta.vercel.app
+
+1. Push repository to GitHub (`main` branch).
 2. Import project in Vercel (Framework Preset: **Vite**, Build Command: `npm run build`, Output Directory: `dist`).
 3. Set `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`, and `VITE_APP_URL` in Vercel Environment Variables.
 4. Add your Vercel deployment URL to Supabase Auth Redirect URLs.
